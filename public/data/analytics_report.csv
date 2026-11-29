@@ -1,0 +1,2 @@
+spark_status,average_carbon_intensity,average_renewable_pct,total_energy_kwh,total_emissions_kgco2e,workload_count,mae,rmse,r2,train_records,test_records,total_workloads,scheduled_workloads,unscheduled_workloads,baseline_emissions_kgco2e,optimized_emissions_kgco2e,emission_reduction_kgco2e,emission_reduction_pct
+Java-free Pandas analytics,426.309162,43.235103,424309.84629200003,180804.91319597326,10000,45.910200055773785,58.502164796472805,0.880059880791992,8000,2000,10000,2464,7536,33292.39788315238,29703.048315157852,3589.3495679945263,10.78128881131424

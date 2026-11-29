@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071019">
+    <meta
+      name="description"
+      content="Carbon-aware cloud and data center workload scheduling analytics."
+    >
+    <title>Carbon Ops | Workload Intelligence</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="./" aria-label="Carbon Ops home">
+          <span class="brand-mark">C</span>
+          <span>CARBON<span class="brand-dim"> / OPS</span></span>
+        </a>
+        <p class="side-label">CONTROL PLANE</p>
+        <nav id="navigation" aria-label="Dashboard sections"></nav>
+        <div class="sidebar-bottom">
+          <div class="system-state"><span class="status-dot"></span><span id="mode-label">Loading telemetry</span></div>
+          <p>Energy-efficient scheduling</p>
+          <p class="muted" id="record-count">Loading dataset</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>PLATFORM</span><span class="slash">/</span><span id="current-section">OVERVIEW</span></div>
+          <div class="top-status"><span class="status-dot"></span> PIPELINE SNAPSHOT</div>
+        </header>
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">CARBON-AWARE COMPUTE INTELLIGENCE</p>
+            <h1 id="page-title">Operations overview</h1>
+            <p class="project-name" id="project-name">Carbon-aware big data analytics</p>
+          </div>
+          <div class="run-stamp">
+            <span class="eyebrow">LAST PIPELINE RUN</span>
+            <strong id="run-time">—</strong>
+          </div>
+        </section>
+        <div id="app-content" aria-live="polite">
+          <div class="loading-panel">Loading generated analytics…</div>
+        </div>
+        <footer>
+          <span>CARBON OPS · ANALYTICS CONSOLE</span>
+          <span id="data-notice">Synthetic demonstration data</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

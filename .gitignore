@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+models/*.pkl
+data/raw/*.csv
+data/processed/*.csv
+output/*.csv
+.streamlit/secrets.toml
+.vercel/
